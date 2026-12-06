@@ -1,0 +1,17 @@
+FONTLOG for Cinzel MK
+=====================
+Cinzel MK is a modified version of Cinzel (https://github.com/NDISCOVER/Cinzel)
+that adds Macedonian Cyrillic.
+
+ChangeLog
+---------
+2026-12-06  Version 2.000-MK
+- Added Macedonian Cyrillic: А–Ш, а–ш, Ѓ ѓ Ќ ќ Ѕ ѕ Ј ј Љ љ Њ њ Џ џ, Ѐ ѐ Ѝ ѝ
+- Kerning for Cyrillic copied from matching Latin letters
+- Added 'cyrl' script to OpenType features
+- Renamed family to "Cinzel MK"
+- Static weights: Regular, Medium, SemiBold, Bold, ExtraBold, Black
+
+Acknowledgements
+----------------
+Original design: Natanael Gama and The Cinzel Project Authors.
